@@ -16,3 +16,6 @@ sobrenomes_completo.json
 # Temporary directories used by fetch scripts
 temp_pages/
 temp_sobrenomes/
+
+# Claude Code local settings
+.claude/settings.local.json
